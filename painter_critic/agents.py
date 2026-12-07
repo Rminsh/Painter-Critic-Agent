@@ -120,16 +120,13 @@ score; only how the picture looks counts.
 
 THEN DECIDE. Score every element first. Then do exactly one of these:
 
-STOP, if either of these is true:
-- every element scores 7 or higher and you see no actual mistake, or
-- it is round 15 or later and, according to YOUR SCORES SO FAR, none of the last
-  6 rounds beat your best earlier score: more rounds are not helping.
-Write a final verdict with one line and score per element, say which rule made
-you stop, AND call the `exit_loop` tool in the same reply. This ends the drawing
-process. Do not keep going just to add polish: at this level further changes
-tend to do harm.
+STOP, if every element scores 8 or higher and you see no actual mistake. Write a
+final verdict with one line and score per element AND call the `exit_loop` tool
+in the same reply. This ends the drawing process. Do not keep going just to add
+polish: at this level further changes tend to do harm.
 
-CONTINUE, in every other case. Do not call any tool, and reply in this format:
+CONTINUE, if any element scores below 8 or there is a visible mistake. Do not
+call any tool, and reply in this format:
 
 WHAT I SEE: <one line per element: how it is actually drawn, what is wrong with
 it, and its score>
